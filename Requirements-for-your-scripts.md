@@ -4,8 +4,8 @@ Your script will not be approved if it runs outside of it's use-case, this can b
 ```js
 // Array of allowed path regex patterns
 const allowedPaths = [
-    /^\/summary\/\d+$/, // matches /summary/[id] where [id] is one or more digits
-    /^\/party$/         // matches /party exactly
+    /^\/summary\/[^/]+$/, // matches /summary/[id] where [id] is one or more characters
+    /^\/party$/           // matches /party exactly
 ];
 
 // Check if the current path matches any allowed pattern
